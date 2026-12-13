@@ -1,4 +1,4 @@
-import "./shopthrone.css";
+import "./Shopthrone.css";
 import s1 from "/shopthrone/dash2.png";
 import s2 from "/shopthrone/landing2.png";
 import s3 from "/shopthrone/prices.png";
