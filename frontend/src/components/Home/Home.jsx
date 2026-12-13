@@ -76,7 +76,7 @@ export default function Home() {
             </div>
             <div className="prevstatus">
               <h3>Previously</h3>
-              <h4>Intern @ Infosys Springboard</h4>
+              <h4>AI R&D Intern @ Debyez Technologies</h4>
             </div>
           </div>
         </div>

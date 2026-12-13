@@ -1,5 +1,6 @@
 import "./project.css";
 import { ArrowUpRight } from "lucide-react";
+import { Link } from "react-router-dom";
 import { useEffect, useRef, useState } from "react";
 import shopthrone from "/shopthrone/shopthrone.png";
 import cybertrone from "/cybertrone/cybertrone.png";
@@ -34,6 +35,7 @@ export default function Project() {
     {
       id: 1,
       title: "E.V.E.",
+      route: "/projects/eve", // opens the E.V.E. case study page
       image: eve,
       type: "Academic Project",
       tech: ["python", "fastapi", "react", "tailwindcss", "postgresql"],
@@ -44,6 +46,7 @@ export default function Project() {
     {
       id: 2,
       title: "ShopThrone",
+      route: "/projects/ShopThrone",
       image: shopthrone,
       type: "Infosys Springboard",
       tech: ["python", "fastapi", "react", "tailwindcss", "postgresql"],
@@ -115,11 +118,20 @@ export default function Project() {
               </div>
 
               <div className="pcomp-section">
-                <h3 className="ptitle">{project.title}</h3>
+                <h3 className="ptitle">
+                  {project.route ? (
+                    <Link to={project.route} className="ptitle-link underline">
+                      {project.title}
+                    </Link>
+                  ) : (
+                    project.title
+                  )}
+                </h3>
                 <div className="pstatus">
                   <a
                     href={project.github}
                     target="_blank"
+                    rel="noreferrer"
                     className="github-link"
                   >
                     Github

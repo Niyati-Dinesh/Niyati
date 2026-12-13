@@ -10,6 +10,11 @@ export default function Skills() {
       description: "The foundation of everything I build",
     },
     {
+      title: "AI/ML",
+      skills: ["PyTorch","Hugging Face","Transformers","LLM's","QLoRA","AI Agents","MAS"],
+      description: "Building intelligent systems",
+    },
+    {
       title: "Frontend",
       skills: ["React", "Tailwind CSS", "Bootstrap"],
       description: "Crafting interfaces that reflects me",
@@ -24,11 +29,7 @@ export default function Skills() {
       skills: ["MongoDB", "PostgreSQL", "MySQL","SQLite", "Prisma"],
       description: "Storing data with structure",
     },
-    {
-      title: "Mobile",
-      skills: ["Flutter"],
-      description: "Cross-platform creation",
-    },
+    
     {
       title: "Tools",
       skills: ["Git", "GitHub"],

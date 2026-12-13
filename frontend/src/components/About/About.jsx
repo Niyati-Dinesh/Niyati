@@ -41,7 +41,7 @@ export default function About() {
           <h1 className="title-2">I'm Niyati</h1>
           <p className="pronounciation">/nee · yuh · thee/</p>
           <p className="myself">
-            I’m a software developer and a third-year Integrated MCA student at
+            I’m a software developer and a fourth-year Integrated MCA student at
             Amrita Vishwa Vidyapeetham. I focus on thoughtful exploration and
             refinement, with attention to the small details that make a product
             feel intentional. I care about how things work, how they’re shaped,
@@ -55,7 +55,7 @@ export default function About() {
             <h3>What I'm Doing</h3>
             <p>
               I’m currently open to part-time roles and internships. Previously,
-              I worked as a Python Development Intern at Infosys Springboard.I’m
+              I worked as an AI R&D intern at Debyez Technologies pvt ltd. I’m
               also an active participant in open-source communities, where I
               enjoy learning different perspectives on coding, design, and
               ideas.
@@ -65,7 +65,7 @@ export default function About() {
             <h3>Outside Of Tech</h3>
             <p>
               When I’m not coding, I can be found singing (mostly when I’m
-              alone), playing my guitar or keyboard, doing cooking experiments,
+              alone), playing my guitar or keyboard, baking,
               and enjoying video games or reading. I also love beaches, colorful
               skies, and good food.
             </p>
